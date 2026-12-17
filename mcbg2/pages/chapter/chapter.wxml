@@ -1,0 +1,25 @@
+<!--pages/chapter/chapter.wxml-->
+<!-- <ad-custom unit-id="adunit-111e4190048e9cbb"></ad-custom> -->
+
+<text class="title">第{{curData.chapter}}章 {{curData.chapter_name}}</text>
+
+<view class="index">
+  <text>★★★（掌握内容）\n★★（熟悉内容）\n无★（了解内容）</text>
+  <view class="line"></view>
+  <mp-html class="index" selectable="true" content="{{curData.chapter_desc}}" />
+</view>
+
+<view wx:if="{{curData.jie==0}}">
+<text class="no_title">{{curData.jie_name}}</text>
+</view>
+<view wx:else>
+<text class="no_title">第{{curData.jie}}节 {{curData.jie_name}}</text>
+</view>
+<!-- <rich-text nodes="{{curData.no_desc}}"></rich-text> 官方富文本实在是功能欠缺，唯有用mp-html插件-->
+
+<view class="no_content">
+  <mp-html selectable="true" content="{{curData.desc}}" />
+</view>
+
+<!-- <ad-custom unit-id="adunit-269095b1193eb2c6"></ad-custom> -->
+<!-- <ad unit-id="adunit-760469a2c761ff68" ad-type="video" ad-theme="white"></ad> -->

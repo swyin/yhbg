@@ -1,0 +1,38 @@
+.searchSprAll{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.searchSpr{
+  display: flex;
+  flex-direction: row;
+  width: 98%;
+}
+
+.btn{
+  width: 30%;
+  height: 60px;
+  line-height: 60px;
+  font-size: medium;
+  margin-left: 1px;
+}
+
+.text{
+  height: 60px;
+  background-color:lightgrey;
+  border-radius: 5px;
+}
+
+.item{
+  width: 98%;
+  height: 40px;
+  font-size: medium;
+  margin-top: 2px;
+}
+
+.scroll{
+  height: 320px;
+  margin-top: 10px;
+}

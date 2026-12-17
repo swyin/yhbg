@@ -1,0 +1,29 @@
+<!--pages/option/option.wxml-->
+<!-- <ad-custom unit-id="adunit-c7efaca371a93c29"></ad-custom> -->
+
+<text>共计{{curArr.length}}题</text>
+<view></view>
+<text>第{{curNum+1}}题：</text>
+<view></view>
+<mp-html content="{{curArr[curNum].question}}" />
+<view class="selectSpr" wx:for="{{curSelect}}" wx:for-item="item" wx:key="index">
+  <button class="btn" type="{{item.status}}" bindtap="onClickBtn" id="{{index}}">{{item.name}}</button>
+</view>
+<view wx:if="{{showNext}}" >
+  <view wx:if="{{selectTrueNum>=trueNum}}">
+    <text>恭喜，答对了！</text>
+  </view>
+  <view wx:else>
+    <text>不好意思，答错了！</text>
+  </view>
+  <view></view>
+  <view wx:if="{{curArr[curNum].desc}}">
+    <text>解析：{{curArr[curNum].desc}}</text>
+  </view>
+  <view wx:else>
+    <text>解析：请自行复习当前章节。</text>
+  </view>
+  <button class="nextBtn" bindtap="onClickNext" >下一题</button>
+</view>
+
+<!-- <ad unit-id="adunit-1d7210b36fa318f0" ad-type="video" ad-theme="white"></ad> -->

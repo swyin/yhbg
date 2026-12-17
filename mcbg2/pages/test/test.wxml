@@ -1,0 +1,16 @@
+<!-- <ad-custom unit-id="adunit-d2465fc037ce1332"></ad-custom> -->
+
+<text>共计{{curArr.length}}题</text>
+<view>
+  <image class="img" src="{{picSrc}}" mode="widthFix" bindtap="onClickPic"></image>
+</view>
+<text>第{{curNum+1}}题：{{isSelect?(isCorrect?"答对了":"答错了")+"（点击选项查看详细信息）":"猜猜我是谁"}}</text>
+<view class="selectSpr">
+  <button class="btn" type="{{curBtnState[0]}}" bindtap="onClick" id="0">{{curArr[curSelect[0]].name}}</button>
+  <button class="btn" type="{{curBtnState[1]}}" bindtap="onClick" id="1">{{curArr[curSelect[1]].name}}</button>
+  <button class="btn" type="{{curBtnState[2]}}" bindtap="onClick" id="2">{{curArr[curSelect[2]].name}}</button>
+  <button class="btn" type="{{curBtnState[3]}}" bindtap="onClick" id="3">{{curArr[curSelect[3]].name}}</button>
+</view>
+<button class="nextBtn" bindtap="onClickNext" wx:if="{{isSelect}}">下一题</button>
+
+<!-- <ad unit-id="adunit-1da5a3b9ee0362b4" ad-type="video" ad-theme="white"></ad> -->

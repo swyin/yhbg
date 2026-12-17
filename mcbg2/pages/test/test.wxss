@@ -1,0 +1,17 @@
+.selectSpr{
+  margin-top: 10px;
+}
+
+.btn{
+  width: 80%;
+  margin-top: 5px;
+}
+
+.nextBtn{
+  width: 80%;
+  margin-top: 5px;
+}
+
+.img{
+  width: 100%;
+}

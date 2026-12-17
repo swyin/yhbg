@@ -1,0 +1,34 @@
+/* pages/chapter/chapter.wxss */
+.title{
+  font-size: x-large;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color:orange;
+  text-decoration: underline;
+  margin-top: 5px;
+}
+
+.index{
+  margin-top: 10px;
+}
+
+.no_title{
+  font-size: large;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color:orange;
+  margin-top: 10px;
+}
+
+.no_content{
+  margin-top: 10px;
+}
+
+.line {
+  width: 95%;
+  margin: 0 auto;
+  height: 2rpx;
+  background-color: rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "药物化学详细信息",
+  "usingComponents": {
+    "mp-html": "mp-html"
+  }
+}

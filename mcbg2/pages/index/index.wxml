@@ -1,0 +1,36 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+
+  <view class="title">考试大纲</view>
+
+  <view class="top_tip">吾生也有涯，而知也无涯。</view>
+
+  <!-- <ad unit-id="adunit-ac66afa999a2cadd"></ad> -->
+
+  <view class="power" wx:key="title" wx:for="{{list}}" wx:for-item="power">
+    <view class="power_info" data-index="{{index}}" bindtap="onClickPowerInfo">
+      <view class="power_info_text">
+        <view class="power_info_text_title">第{{power.chapter}}章</view>
+        <view class="power_info_text_tip">{{power.chapter_name}}</view>
+      </view>
+      <image wx:if="{{!power.showItem}}" class="power_info_more" src="../../image/arrow.svg"></image>
+      <image wx:if="{{power.showItem}}" class="power_info_less" src="../../image/arrow.svg"></image>
+    </view>
+    <view wx:if="{{power.showItem}}">
+      <view wx:key="title" wx:for="{{power.list}}">
+        <view class="line"></view>
+        <view class="power_item" bindtap="jumpPage" data-data="{{item}}">
+          <view class="power_item_title" wx:if="{{item.jie==0}}">总览</view>
+          <view class="power_item_title" wx:elif="{{item.jie>100}}">章后练习 {{item.jie_name}}</view>
+          <view class="power_item_title" wx:else>第{{item.jie}}节 {{item.jie_name}}</view>
+          <image class="power_item_icon" src="../../image/arrow.svg"></image>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
+
+<!-- <button bindtap="shouquan">授权</button>
+<button bindtap="getOpenId">获取openid</button> -->
+
+<!-- <ad-custom unit-id="adunit-2b4ae4ca8ae4140f"></ad-custom> -->

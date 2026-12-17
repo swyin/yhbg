@@ -1,0 +1,24 @@
+.name{
+  font-size:x-large;
+  margin-top: 10px;
+}
+
+.nameSpr{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title{
+  font-size: large;
+  background-color: #ff7f00;
+  color: #fff;
+}
+
+.block{
+  margin-top: 30px;
+}
+
+.img{
+  width: 100%;
+}

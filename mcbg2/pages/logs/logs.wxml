@@ -1,0 +1,81 @@
+<!-- <ad unit-id="adunit-5ef4be6b48c8c4e1"></ad> -->
+
+<image class="img" src="{{picSrc}}" mode="widthFix" bindtap="onClickPic" id="1"></image>
+
+<view class="nameSpr">
+  <text class="name" user-select>{{curData.name}}</text>
+</view>
+
+<view class="block">
+  <text class="title" space="nbsp">化  学  名：</text>
+  <view wx:if="{{curData.name2==nil}}">
+    <text user-select>{{noStrStr}}</text>
+  </view>
+  <view wx:else>
+    <mp-html selectable="true" content="{{curData.name2}}" />
+  </view>
+</view>
+
+<view class="block">
+  <text class="title">结构类型：</text>
+  <view wx:if="{{curData.type==nil}}">
+      <text user-select>{{noStrStr}}</text>
+  </view>
+  <view wx:else>
+    <mp-html selectable="true" content="{{curData.type}}" />
+  </view>
+</view>
+
+<view class="block">
+  <text class="title">理化性质：</text>
+  <view wx:if="{{curData.desc==nil}}">
+    <text user-select>{{noStrStr}}</text>
+  </view>
+  <view wx:else>
+    <mp-html selectable="true" content="{{curData.desc}}" />
+  </view>
+</view>
+
+<view class="block">
+  <text class="title">体内代谢：</text>
+  <view wx:if="{{curData.desc2==nil}}">
+    <text user-select>{{noStrStr}}</text>
+  </view>
+  <view wx:else>
+    <mp-html selectable="true" content="{{curData.desc2}}" />
+  </view>
+</view>
+
+<view class="block">
+  <text class="title">作用机制：</text>
+  <view wx:if="{{curData.desc4==nil}}">
+    <text user-select>{{noStrStr}}</text>
+  </view>
+  <view wx:else>
+    <mp-html selectable="true" content="{{curData.desc4}}" />
+  </view>
+</view>
+
+<view class="block">
+  <text class="title">临床应用：</text>
+  <view wx:if="{{curData.desc5==nil}}">
+    <text user-select>{{noStrStr}}</text>
+  </view>
+  <view wx:else>
+    <mp-html selectable="true" content="{{curData.desc5}}" />
+  </view>
+</view>
+
+<!-- <ad-custom unit-id="adunit-09ca12ad98b9f79a"></ad-custom> -->
+
+<view class="block">
+  <text class="title" space="nbsp">合         成：</text>
+  <mp-html selectable="true" content="{{str2}}" />
+  <image class="img" src="{{picSrc2}}" mode="widthFix" bindtap="onClickPic" id="2" binderror="onNoPic"></image>
+</view>
+
+<view class="block">
+  <text class="title" space="nbsp">巧         记：</text>
+  <mp-html selectable="true" content="{{str3}}" />
+  <image class="img" src="{{picSrc3}}" mode="widthFix" bindtap="onClickPic" id="3" binderror="onNoPic"></image>
+</view>

@@ -1,0 +1,45 @@
+{
+  "pages":[
+    "pages/index/index",
+    "pages/test/test",
+    "pages/search/search",
+    "pages/call/call",
+    "pages/chapter/chapter",
+    "pages/logs/logs",
+    "pages/option/option"
+  ],
+  "window":{
+    "backgroundTextStyle":"light",
+    "navigationBarBackgroundColor": "#ff7f00",
+    "navigationBarTitleText": "药物化学不挂东南枝",
+    "navigationBarTextStyle":"white"
+  },
+  "sitemapLocation": "sitemap.json",
+  "tabBar": {  
+    "color": "#a9b7b7",  
+    "selectedColor": "#11cd6e",  
+    "borderStyle":"white",  
+    "list": [{  
+        "selectedIconPath": "image/icon2.png",  
+        "iconPath": "image/icon.png",  
+        "pagePath": "pages/index/index",  
+        "text": "大纲"  
+      },{  
+      "selectedIconPath": "image/icon2.png",  
+      "iconPath": "image/icon.png",  
+      "pagePath": "pages/test/test",  
+      "text": "刷题"  
+    }, {  
+      "selectedIconPath": "image/icon2.png",  
+      "iconPath": "image/icon.png",  
+      "pagePath": "pages/search/search",  
+      "text": "搜索"  
+    }, {  
+      "selectedIconPath": "image/icon2.png",  
+      "iconPath": "image/icon.png",  
+      "pagePath": "pages/call/call",  
+      "text": "反馈"  
+    }]  
+  },
+  "cloud": true
+}

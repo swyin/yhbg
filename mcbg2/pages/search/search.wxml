@@ -1,0 +1,15 @@
+<!-- <ad unit-id="adunit-f91f4d2ed583e0c9"></ad> -->
+<!-- <ad-custom unit-id="adunit-5c69cb181113dac1"></ad-custom> -->
+
+<view class="searchSprAll">
+  <view class="searchSpr">
+    <textarea class="text" placeholder="请输入药物化学通用名（可单字或相连字）" bindinput="textChange"></textarea>
+    <button class="btn" bindtap="onClick" type="primary">搜 索</button>
+  </view>
+</view>
+
+<scroll-view class="scroll" scroll-y="true">
+  <view wx:for="{{result}}" wx:key="id" wx:for-item="item">
+    <button class="item" type="primary" bindtap="onClickBtn" id="{{item.id}}" data-info="{{item}}">{{item.name}}</button>
+  </view>
+</scroll-view>

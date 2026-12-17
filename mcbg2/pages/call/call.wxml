@@ -1,0 +1,11 @@
+<!--pages/call/call.wxml-->
+<!-- <ad-custom unit-id="adunit-aedcf9cda318602c"></ad-custom> -->
+
+<view class="labelSpr">
+  <text class="label">如有错漏、更新不及时等问题或学术交流需求可加QQ群交流\n_(:з」∠)_</text>
+</view>
+<view class="picSpr">
+  <image class="img" src="{{picUrl}}" mode="widthFix" bindtap="onClickPic"></image>
+</view>
+
+<!-- <ad-custom unit-id="adunit-ee2781758fc4e965"></ad-custom> -->
