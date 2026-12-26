@@ -20,22 +20,37 @@ Page({
       menus:['shareAppMessage','shareTimeline']
     })
     
-    app.getData(app.dataType.CHAPTER).then((data)=>{
-      var arr=[]
-      app.getData(app.dataType.JIE).then((data2)=>{
-        data.forEach(element => {
-          arr=arr.concat(element)
-          data2.forEach(element2 => {
-            if(element2.chapter==element.chapter){
-              if(element.list==undefined){
-                element.list=[element2]
-              }else{
-                element.list=element.list.concat(element2)
-              }
+    // app.getData(app.dataType.CHAPTER).then((data)=>{
+    //   var arr=[]
+    //   app.getData(app.dataType.JIE).then((data2)=>{
+    //     data.forEach(element => {
+    //       arr=arr.concat(element)
+    //       data2.forEach(element2 => {
+    //         if(element2.chapter==element.chapter){
+    //           if(element.list==undefined){
+    //             element.list=[element2]
+    //           }else{
+    //             element.list=element.list.concat(element2)
+    //           }
+    //         }
+    //       });
+    //     });
+    //     this.setData({list:arr})
+    //   })
+    // })
+
+    app.getData(app.dataType.CHAPTER).then((chapter)=>{
+      app.getData(app.dataType.JIE).then((jie)=>{
+        for (let i = 0; i < chapter.length; i++){
+          var list=[]
+          for (let j = 0; j < jie.length; j++){
+            if(jie[j].chapter==chapter[i].chapter){
+              list=list.concat(jie[j])
             }
-          });
-        });
-        this.setData({list:arr})
+          }
+          chapter[i].list=list
+        }
+        this.setData({list:chapter})
       })
     })
 
