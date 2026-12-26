@@ -1,5 +1,6 @@
-[
-  {"chapter":"1","chapter_name":"绪论",},
+{
+"list":[
+  {"chapter":"1","chapter_name":"绪论"},
   {"chapter":"2","chapter_name":"新药研究的基本原理与方法","desc":"新药研究的基本原理与方法分类：<br>概述<br>药物受体相互作用<br>先导化合物的发现途径和优化方法"},
   {"chapter":"3","chapter_name":"药物代谢反应","desc":"药物代谢反应分类：<br>概述<br>第I相生物转化的规律<br>第II相生物转化"},
   {"chapter":"4","chapter_name":"中枢神经系统药物","desc":"中枢神经系统药物分类：<br>镇静催眠药<br>抗癫痫药<br>抗精神病药<br>抗抑郁药<br>镇痛药<br>神经退行性疾病治疗药物"},
@@ -10,7 +11,6 @@
   {"chapter":"9","chapter_name":"抗肿瘤药","desc":"抗肿瘤药分类：<br>生物烷化剂<br>抗代谢药物"},
   {"chapter":"10","chapter_name":"抗生素","desc":"抗生素分类：<br>β-内酰胺抗生素<br>四环素类<br>氨基糖苷抗生素<br>大环内酯类<br>氯霉素类抗生素"},
   {"chapter":"11","chapter_name":"合成抗菌药及其他抗感染药物","desc":"合成抗菌药及其他抗感染药物分类：<br>喹诺酮类抗菌药<br>磺胺类药物及抗菌增效剂<br>抗结核药物<br>抗真菌药物<br>抗病毒药物"},
-  {"chapter":"13","chapter_name":"激素类药物",},
-  {"chapter":"14","chapter_name":"维生素",},
-  
-]
+  {"chapter":"13","chapter_name":"激素类药物"},
+  {"chapter":"14","chapter_name":"维生素"}]
+}
